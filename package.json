@@ -1,0 +1,19 @@
+{
+  "name": "outreach-engine",
+  "version": "1.0.0",
+  "description": "A Claude skill that runs researched, personalised cold outreach end to end, configured to your own business. Reads mail and writes drafts over IMAP. Never sends.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test --test-timeout 30000 \"tests/*.test.mjs\"",
+    "doctor": "node skill/scripts/doctor.mjs",
+    "proof": "node skill/scripts/doctor.mjs --no-send-proof-only",
+    "install-skill": "./install.sh",
+    "link-skill": "./install.sh --link"
+  },
+  "keywords": ["claude", "claude-skill", "outreach", "cold-email", "imap", "prospecting"],
+  "dependencies": {},
+  "devDependencies": {}
+}

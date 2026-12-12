@@ -1,0 +1,125 @@
+{
+  "_profile": "TEST A. An independent music promoter who gets songs placed on playlists, blogs and radio, targeting musicians. The hardest market in this set: most of its population has no money, so the pay gate carries the whole weight.",
+
+  "profile": {
+    "operator": { "name": "Nadia Okonjo", "role": "independent music promoter", "pronouns": "she/her", "location": "Manchester, England" },
+    "business": {
+      "name": "Second Signal",
+      "what_you_do": "I get independent releases onto editorial playlists, specialist radio and music blogs, one campaign per release.",
+      "years_doing_it": 6,
+      "proof": [
+        "41 campaigns in the last two years, 29 of which landed at least one editorial playlist",
+        "Regular placements on BBC Introducing and three named specialist shows",
+        "Two clients signed to labels during a campaign"
+      ],
+      "what_makes_you_different": "I only take releases I would listen to, and I tell an artist before they pay if I do not think I can place theirs. A PR company that takes every client cannot say that."
+    },
+    "services": [
+      {
+        "name": "Full release campaign",
+        "what_it_is": "Six weeks of promotion around one single: pitch writing, playlist and radio submissions, blog outreach, and a weekly report of who heard it and what they said.",
+        "deliverables": ["press release and one-line pitch", "playlist submissions", "specialist radio submissions", "blog and podcast outreach", "weekly placement report"],
+        "price": "£850 per single",
+        "price_note": "half up front, half at week three. No retainer and no minimum term.",
+        "best_for": "An artist with a finished, mastered single and a release date at least five weeks out."
+      },
+      {
+        "name": "Playlist-only push",
+        "what_it_is": "The narrow version: editorial and curator playlist submissions only, two weeks.",
+        "deliverables": ["pitch writing", "editorial submission", "curator outreach", "one report"],
+        "price": "£300 per single",
+        "price_note": "paid up front",
+        "best_for": "An artist testing whether promotion is worth it at all, or one who already handles their own radio."
+      }
+    ],
+    "outreach_goal": "Four full campaigns a month, booked at least three weeks before each release date.",
+    "offer": {
+      "free_value": "A written read of their last release's positioning: the three things in its metadata and artwork that are costing it playlist adds. Useful whether or not they ever reply.",
+      "ask": "reply with the word read and I will send the positioning read for your last single",
+      "close_ask": "Shall I hold the week of the 14th for you?",
+      "terms": "Half up front, half at week three. Booked at least three weeks before the release date, because anything later misses the editorial windows."
+    },
+    "positioning": {
+      "core_argument": "A release does not fail because the song is bad. It fails because nobody whose job is to find songs ever heard it, and the submission windows closed before it came out.",
+      "stakes": "Every release that goes out without being pitched is a song that will never have a second chance: editorial will not look at a track that is already three months old.",
+      "never_say": [
+        "anything about going viral, blowing up, or the algorithm",
+        "any promise about stream counts, follower growth or chart positions",
+        "'your music deserves to be heard': it is what every scam in this market opens with"
+      ]
+    },
+    "compliance": {
+      "commercial_email": true,
+      "opt_out_line": "If you would rather I did not write again, reply with the word stop and I will not.",
+      "postal_address": "Second Signal, 118 Ducie Street, Suite 4, Manchester, M1 2JW",
+      "honour_opt_out_within_days": 2,
+      "log_where_each_address_was_published": true
+    },
+    "copy": {
+      "prices_in_cold_email": false,
+      "word_cap": 200,
+      "word_floor": 50,
+      "register": "Plain and specific, like someone who actually listened to the track. No industry language, no hype, no exclamation marks.",
+      "banned_phrases": ["deserves to be heard", "industry connections", "we have worked with", "submit your music", "A&R", "exposure"],
+      "required_phrases": []
+    },
+    "follow_up": { "intervals_days": [5, 12], "max_follow_ups": 2, "rule": "A follow-up must name something that changed: a new submission window, a curator who opened a similar track, or the release date getting closer." }
+  },
+
+  "targeting": {
+    "audience": {
+      "who": ["independent recording artists with a release scheduled", "small independent labels releasing two to ten records a year", "artist managers handling one or two acts"],
+      "ideal": "An artist with a mastered single due in five to eight weeks, who has released before, sells music or merch directly, and has paid a distributor to get the last one out. They know promotion exists and they have paid for the release itself.",
+      "decision_maker": "The artist, or their manager where one exists. A label's A&R does not buy this; the label owner does.",
+      "not": ["anyone with no release scheduled", "artists whose entire presence is free streaming profiles", "major-label or major-distributed acts: they have a press team", "anyone offering to pay in 'exposure' or revenue share"]
+    },
+    "geographies": { "include": ["GB", "IE"], "exclude": [], "_note": "UK-based and writing to UK prospects, so operating under PECR with a working opt-out. The operator took their own advice on B2B versus individual subscribers and limits cold mail to acts and labels trading as registered companies; everyone else is contacted only through a public submission channel they themselves published for this purpose." },
+    "platforms": [
+      { "name": "Bandcamp", "how": "genre and location tag pages, then each artist's own page for the contact link", "search_shape": "<genre> tag, filtered by location", "yields": "measured: artists here sell music directly, so the first pay signal is already proven", "notes": "A Bandcamp page with a store is the single densest source of artists who have already spent money on a release." },
+      { "name": "Specialist radio playout logs", "how": "public tracklists from specialist shows, which name the artist and often the label", "search_shape": "show name + month", "yields": "unmeasured", "notes": "Anyone played on specialist radio has a release and cares about placement. Very high intent, low volume." },
+      { "name": "Independent label rosters", "how": "label sites list their artists and usually a contact address", "search_shape": "label name + roster", "yields": "unmeasured", "notes": "A roster artist is on a label, which is itself a pay signal, and the label may buy campaigns for several." }
+    ],
+    "qualification": {
+      "min_pay_signals": 2,
+      "pay_signals": [
+        { "name": "sells_music_direct", "proves": "they take money from listeners directly", "verify_by": "a store or buy control on their own Bandcamp or site, not a streaming link" },
+        { "name": "sells_merch", "proves": "they have paid for stock or a print-on-demand account", "verify_by": "a merch store on a paid platform, or a store subdomain of their own" },
+        { "name": "pays_distributor", "proves": "they pay to release music", "verify_by": "a named distributor credit on a release page, or a distributor's ISRC prefix" },
+        { "name": "on_a_label", "proves": "somebody else is spending money on them", "verify_by": "a named label on the release, verified on the label's own site" },
+        { "name": "ticketed_live", "proves": "they play shows people pay to attend", "verify_by": "a listing on a ticketing platform, with a date" },
+        { "name": "paying_fans", "proves": "recurring income from fans", "verify_by": "a membership page with public tiers" }
+      ],
+      "never_counts": ["Spotify, Apple Music, SoundCloud, Audiomack, YouTube, Instagram, TikTok, X, Linktree, Discord, Twitch: free profiles, and exactly where unpaid artists live"],
+      "activity": {
+        "conditions": [
+          { "name": "a release scheduled or out in the last 45 days", "threshold": "within 45 days either way", "why": "no release means nothing to promote and no reason to buy" },
+          { "name": "releases in the last 12 months", "threshold": "2 or more", "why": "someone who releases once never builds a promotion habit" },
+          { "name": "releases lifetime", "threshold": "4 or more", "why": "a first release is almost never a paid campaign" },
+          { "name": "monthly audience", "threshold": "between 500 and 150,000", "why": "below the floor there is nothing to report on; above it they already have a press team" }
+        ],
+        "missing_history_is": "drop"
+      },
+      "disqualifiers": [
+        "No release date and no recent release: nothing to promote.",
+        "A press or PR address on their own domain: they already have somebody.",
+        "A management or booking address at an agency domain: write to the agency, not the artist, and never use the artist's first name.",
+        "Entire presence is free streaming and social profiles.",
+        "Any act whose last three releases were self-described as demos."
+      ]
+    },
+    "opportunities": [
+      { "angle": "release_imminent", "claim": "Their release is dated inside the window where editorial submissions still work, and nothing has been pitched.", "verified_by": "a release date published by them, and no press release or pitch page anywhere", "require_phrases": [], "rank": 1 },
+      { "angle": "metadata_costing_adds", "claim": "Something specific in the last release's metadata or artwork is costing playlist adds: a missing genre tag, a mastered-for-nothing loudness, a title that duplicates another artist's.", "verified_by": "read off the release page itself, named exactly", "one_page_is_not_enough": false, "rank": 2 },
+      { "angle": "played_but_never_pitched", "claim": "They were played on a named specialist show without ever submitting anything, which means a curator found them by accident.", "verified_by": "the show's own public tracklist, with the date", "rank": 3 }
+    ],
+    "research": {
+      "depth": "listen to 30 seconds of the most recent release, then read its own page",
+      "must_find": "one thing about this specific release that a promoter would notice and the artist would not: a tag, a credit, a date, a title clash, a mastering decision",
+      "verify_on_every_variant": true,
+      "never_claim": ["any projection of streams, adds or placements", "that a specific curator will like it", "that their current promoter is doing a bad job"]
+    },
+    "throughput": { "researched_per_session": "8-12", "note": "Each lead needs a listen, so this market is slower per prospect than most." }
+  },
+
+  "rules": "# My outreach rules\n\n## Research\n\n- Listen to the most recent release before writing. Thirty seconds is enough to say something true, and nothing in the email works without it.\n- Never write about a release I have not heard.\n\n## Who to write to\n\n- Two pay signals, or skip them. A free streaming profile is not a signal.\n- No release scheduled and nothing out in six weeks: skip. There is nothing to sell them.\n- If they already have a PR address on their own domain, skip.\n\n## Writing\n\n- No prices in a cold email. The number goes in the reply.\n- Never promise a placement, a stream count or a chart position, in any wording, ever. It is the line every scam in this market crosses and it is how artists tell us apart.\n- No industry jargon. No A&R, no synergy, no exposure.\n- Under 200 words.\n\n## Follow-ups\n\n- Two maximum, and each must name something that changed.\n\n## Never\n\n- Never write to an artist whose last three releases were demos.\n- Never use an artist's first name on an agency or management address.\n"
+}

@@ -1,0 +1,127 @@
+{
+  "_profile": "TEST B. A web developer targeting local service businesses. The opposite market to A: these prospects have revenue and a budget line, so the pitch is about customers and payback rather than art.",
+
+  "profile": {
+    "operator": { "name": "Tom Varga", "role": "freelance web developer", "pronouns": "he/him", "location": "Columbus, Ohio" },
+    "business": {
+      "name": "Varga Web",
+      "what_you_do": "I build and host five-page websites for local service businesses, and the business owns the domain, the code and the content outright.",
+      "years_doing_it": 9,
+      "proof": [
+        "Built and still maintain 60-odd sites for trades and clinics in central Ohio",
+        "An HVAC client went from 2 to 11 form enquiries a week after the rebuild; both numbers are from their own form logs",
+        "Every site scores above 90 on mobile performance at handover, and I show the report"
+      ],
+      "what_makes_you_different": "No subscription and no lock-in. The domain is in the client's name from day one and they can take the whole site elsewhere whenever they want."
+    },
+    "services": [
+      {
+        "name": "Five-page business site",
+        "what_it_is": "Home, services, about, reviews, contact. Written, built, mobile-first, with the forms and tracking wired up and the local search listing cleaned up.",
+        "deliverables": ["five pages", "copy from an interview with the owner", "contact and quote forms", "Google Business Profile tidy-up", "analytics", "handover with an admin panel"],
+        "price": "$2,400",
+        "price_note": "half up front, half at launch. Hosting $15 a month or they host it themselves; domain paid direct to the registrar.",
+        "best_for": "An established local business whose current site predates mobile or is rented from a builder."
+      },
+      {
+        "name": "One-page site",
+        "what_it_is": "Everything that matters on one screen: what they do, the service area, reviews, and a quote form.",
+        "deliverables": ["single page", "quote form", "Google Business Profile tidy-up", "analytics"],
+        "price": "$900",
+        "price_note": "paid at launch",
+        "best_for": "A newer business, a sole trader, or anyone who wants to see the work before committing to the full build."
+      }
+    ],
+    "outreach_goal": "Two builds a month, booked three to four weeks ahead.",
+    "offer": {
+      "free_value": "The two fixes on their current site that are costing them calls this month, written out so their current provider could do them. Specific, and useful whether or not they ever reply.",
+      "ask": "reply with the word plan and I will send the page plan for your site",
+      "close_ask": "Shall I send the deposit link and start Monday?",
+      "terms": "Half up front, half at launch. Two weeks from the interview to live."
+    },
+    "positioning": {
+      "core_argument": "You already have a website. It is just owned by somebody else, and it stops existing the month you stop paying them.",
+      "stakes": "A site that renders at desktop width on a phone loses the caller before they read the number, and most of these businesses get most of their traffic on a phone.",
+      "never_say": ["anything about design trends, aesthetics or 'modernising the look'", "the word rebrand", "any traffic or ranking number I have not measured"]
+    },
+    "compliance": {
+      "commercial_email": true,
+      "opt_out_line": "If you would rather I did not write again, reply with the word stop and I will not.",
+      "postal_address": "Varga Web, 1335 Dublin Road, Box 212, Columbus, OH 43215",
+      "honour_opt_out_within_days": 3,
+      "log_where_each_address_was_published": true
+    },
+    "copy": {
+      "prices_in_cold_email": false,
+      "word_cap": 220,
+      "word_floor": 60,
+      "register": "Plain, commercial, concrete. Like a tradesman writing to a tradesman. Short sentences.",
+      "banned_phrases": ["stunning", "beautiful website", "online presence", "digital transformation", "bring your business online", "modern design", "responsive design"],
+      "required_phrases": []
+    },
+    "follow_up": { "intervals_days": [4, 11], "max_follow_ups": 2, "rule": "A follow-up names a second verified defect, or offers the fix for the first one written out in full." }
+  },
+
+  "targeting": {
+    "audience": {
+      "who": ["HVAC, plumbing, electrical and roofing contractors", "dental, chiropractic and physio clinics", "law firms with one to four attorneys", "landscapers and tree services", "driving schools, dance schools, music schools"],
+      "ideal": "An owner-operated local business, five to forty staff, trading at least four years, with a site that is either rented from a builder or last touched before 2018, and visible proof they already spend money on getting customers.",
+      "decision_maker": "The owner. Not the office manager, who reads the mail and has no budget. Where the mailbox is an office address, the pitch names no first name and asks for the owner by role.",
+      "not": ["franchises: the site is decided at corporate", "anyone with an agency credit in the footer", "national chains", "businesses with no reviews and no trading history"]
+    },
+    "geographies": { "include": ["US"], "exclude": ["CA", "GB", "DE", "NL", "IE", "AU"], "_note": "US only, under CAN-SPAM, with a working opt-out and the postal address above on every message. Canada is excluded because CASL is consent-based; the EU and UK likewise." },
+    "platforms": [
+      { "name": "OpenStreetMap via Overpass", "how": "query by region and business type, with the email filter inside the query", "search_shape": "amenity/shop/craft tags + bounding box", "yields": "measured: businesses, with a published email on a minority of records", "notes": "Free, no key. Put the email filter in the query or you pull a whole state and filter locally. A 502 means retry a mirror. Save per region." },
+      { "name": "State licence registries", "how": "contractor and clinic licence lookups, which are public and often list a business address and sometimes an email", "search_shape": "trade + county", "yields": "unmeasured", "notes": "A licence is itself proof of a real trading business, and the renewal fee is a pay signal." },
+      { "name": "Chamber of commerce directories", "how": "member lists, usually with a site and an address", "search_shape": "city + chamber + directory", "yields": "unmeasured", "notes": "Membership costs money, so every member has already paid for customer acquisition." },
+      { "name": "Trade association member lists", "how": "association sites publish members by state", "search_shape": "association + state", "yields": "unmeasured", "notes": "Same logic as the chamber, and usually better contact data." }
+    ],
+    "qualification": {
+      "min_pay_signals": 2,
+      "pay_signals": [
+        { "name": "owns_domain", "proves": "they pay a registrar, every year", "verify_by": "a site on their own domain that resolves and that I fetched" },
+        { "name": "pays_builder", "proves": "a monthly subscription to a site platform", "verify_by": "a builder-only fingerprint on the page, never a hosting or widget fingerprint" },
+        { "name": "pays_email_host", "proves": "a paid mailbox seat rather than free webmail", "verify_by": "an MX record pointing at a paid provider on their own domain" },
+        { "name": "pays_for_ads", "proves": "an advertising account with a card on file", "verify_by": "a Google Ads AW- conversion id in the page. A free-to-install social pixel does not count." },
+        { "name": "online_booking", "proves": "a paid scheduling product", "verify_by": "a paid booking platform embed. Free tiers of scheduling tools are excluded explicitly." },
+        { "name": "takes_cards", "proves": "a merchant account", "verify_by": "a payment provider's checkout or portal on their own domain" },
+        { "name": "published_rates", "proves": "an established commercial operation", "verify_by": "a price or rate card published on their own site" },
+        { "name": "trade_member", "proves": "a paid membership", "verify_by": "an association or chamber badge, confirmed on the association's own member list" }
+      ],
+      "never_counts": ["a Facebook page", "a free Google Business Profile", "a Yelp listing", "a free scheduling link", "a social pixel"],
+      "activity": {
+        "conditions": [
+          { "name": "a review in the last 90 days", "threshold": "at least one", "why": "proof the business is still trading and serving customers" },
+          { "name": "trading history", "threshold": "4 years or more", "why": "under four years they are usually still spending on tools, not marketing" },
+          { "name": "staff size", "threshold": "between 3 and 40", "why": "below three there is rarely a budget; above forty there is a marketing manager and a procurement process" }
+        ],
+        "missing_history_is": "drop"
+      },
+      "disqualifiers": [
+        "An agency or developer credit in the footer: somebody already has this account.",
+        "A static site generator in the meta generator tag, or hand-rolled markup with no CMS trace: a technical owner, who will never hire a developer and will say so.",
+        "A parked, placeholder, maintenance or host-default page: there is nothing of theirs to audit. Match on title and headings only.",
+        "Institutional domains: .edu, .gov, .mil, .k12.*",
+        "A franchise or a chain location on a corporate domain.",
+        "No verified defect and no builder fingerprint: hand-built, and not a prospect."
+      ]
+    },
+    "opportunities": [
+      { "angle": "nomobile", "claim": "There is no viewport tag, so a phone renders the site at desktop width and the visitor pinches to find the phone number.", "verified_by": "the meta viewport tag is absent from the fetched page", "rank": 1 },
+      { "angle": "rent", "claim": "The site is built on a named builder, which means it is rented: stop the subscription and the site goes, because the template was never theirs.", "verified_by": "a builder-only signature, never a hosting signature or an embedded widget", "rank": 2 },
+      { "angle": "nossl", "claim": "The site answers on http but not https, so a browser warns the visitor before they read a word.", "verified_by": "https fails with an SSL-specific error and http returns 200. A timeout does not count.", "rank": 3 },
+      { "angle": "noform", "claim": "There is no way to get in touch from the site except a phone number, so every after-hours visitor is lost.", "verified_by": "no form and no mailto on the homepage and on /contact", "one_page_is_not_enough": true, "rank": 4 },
+      { "angle": "title_home", "claim": "The page title opens with 'Home', spending the strongest position in a search result on a menu label.", "verified_by": "the title tag begins with Home or Homepage", "rank": 5 }
+    ],
+    "research": {
+      "depth": "fetch the homepage and /contact, check the title, description, viewport, SSL and forms, and read their Google Business Profile reviews for what customers actually mention",
+      "must_find": "one defect they are currently paying for that is quietly not working",
+      "verify_on_every_variant": true,
+      "quote_clip_length": null,
+      "never_claim": ["a load time or a ranking I measured once without a control", "what their current builder subscription costs them", "that their title and their heading 'do different jobs': measured, that is normal correct design and fires on good sites"]
+    },
+    "throughput": { "researched_per_session": "10-15", "note": "Checks are mechanical here, so this market is faster per prospect than a creative one." }
+  },
+
+  "rules": "# My outreach rules\n\n## Research\n\n- Fetch the homepage and /contact before writing. Check www and apex, http and https. A claim true of one page is usually not true of the site.\n- Read their reviews. What customers complain about is the best hook there is.\n\n## Who to write to\n\n- Two pay signals, or skip.\n- An agency credit in the footer means somebody already has this account: skip.\n- No builder fingerprint and no verified defect means they hand-built it: skip. They will never hire me.\n\n## Writing\n\n- No prices in a cold email. The payback maths goes in the reply, where there is a number to work with.\n- Never quote what I think their builder charges them.\n- Never pitch a redesign. Nobody wants one. Audit, give away two fixes, then make the ownership argument.\n- Never mention their footer or their copyright year.\n- Plain commercial English. No design words.\n\n## Which inbox\n\n- Reply from the inbox that holds the thread.\n\n## Never\n\n- Never write to an office manager by first name and ask them to buy something.\n- Never claim a performance number without running a control first.\n"
+}

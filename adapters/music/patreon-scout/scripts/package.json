@@ -1,0 +1,8 @@
+{
+  "name": "patreon-scout",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "youtubei.js": "^18.3.0"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "_comment": "WHO YOU WANT, WHERE, AND WHAT DISQUALIFIES THEM. Replace every value. The qualification block is the part that decides whether this works: a large pool is not a source.",
+
+  "audience": {
+    "who": [
+      "CHANGEME: the kind of person or business you want, named as they would name themselves"
+    ],
+    "ideal": "CHANGEME: the single best prospect you can describe. Be concrete enough that Claude could recognise one in a search result.",
+    "decision_maker": "CHANGEME: who in that organisation actually decides and pays. Writing to the wrong person is the most common silent failure.",
+    "not": [
+      "CHANGEME: who to exclude, and why. Specifics beat categories."
+    ]
+  },
+
+  "geographies": {
+    "include": ["CHANGEME: countries or regions, e.g. US, CA"],
+    "exclude": [],
+    "_comment": "Cold email law differs by country, and it is the RECIPIENT's location that binds you. Several jurisdictions require prior consent rather than opt-out, which makes cold B2C mail there unlawful however it is written. Common practice: US and Canada are the most workable for opt-out cold mail; the EU/EEA and the UK require consent for individuals and sole traders (UK PECR reg 2 treats an unincorporated sole trader as an individual subscriber). Germany and the Netherlands are stricter again. Get your own advice; then put the answer here, because the gate enforces this list before a single page is fetched, which also saves the fetching."
+  },
+
+  "platforms": [
+    {
+      "name": "CHANGEME: where your prospects are publicly listed with a contact address",
+      "how": "CHANGEME: how to search it. A free public API, a search page, a directory, a membership list.",
+      "search_shape": "CHANGEME: the query pattern that works, e.g. '<trade> <city>' or '<genre> producer <city>'",
+      "yields": "unmeasured",
+      "notes": "Record what you measure here after each run: yield per 100 checked, how often an address is published, what proportion are already contacted. That number is what tells you whether to keep using it."
+    }
+  ],
+
+  "qualification": {
+    "_comment": "The gate. Two independent public signals that money already moves, or no pitch. This is the single highest-value rule in the system: most of any scraped pool is reachable only at a free mail address, and that is the group that does not buy. Enthusiasm is not budget.",
+
+    "min_pay_signals": 2,
+    "pay_signals": [
+      {
+        "name": "CHANGEME: e.g. owns_domain",
+        "proves": "CHANGEME: what money this proves is already moving",
+        "verify_by": "CHANGEME: the exact thing you must SEE to record it. A host, a published credit, a page element. Never an inference."
+      }
+    ],
+    "never_counts": [
+      "CHANGEME: free platform profiles in your market. These are where people with no budget live, and on their own they prove nothing."
+    ],
+
+    "activity": {
+      "_comment": "Is this prospect working NOW? Set measurable conditions, and treat missing history as a drop rather than a pass, because the point of the rule is to stop assuming.",
+      "conditions": [
+        { "name": "CHANGEME: e.g. last public activity", "threshold": "CHANGEME: e.g. within 45 days", "why": "working now, not sometime this year" }
+      ],
+      "missing_history_is": "drop"
+    },
+
+    "disqualifiers": [
+      "No verified finding: if you cannot name one specific true thing about them, skip the lead. There is no fallback template.",
+      "Already contacted: on the suppression list or in the journal.",
+      "A role or third-party mailbox where a person is required (booking@, press@, info@ for a personal pitch).",
+      "An institution: .edu, .gov, .mil, .k12.*, .ac.*, .gc.ca. They own their domain, have IT, and buy through procurement.",
+      "A technical owner, where your service is technical: someone who built the thing themselves will never hire you and will tell you so.",
+      "CHANGEME: your own disqualifiers. Each one should come from a lead you wish you had not written to."
+    ]
+  },
+
+  "opportunities": [
+    {
+      "_comment": "An angle is a claim you can VERIFY, plus how you verify it. The guard refuses any message asserting a claim with no verified value behind it, so an angle with no verification method cannot be used.",
+      "angle": "CHANGEME: short key, e.g. no_website",
+      "claim": "CHANGEME: what you tell them, in one sentence",
+      "verified_by": "CHANGEME: exactly what you must observe before claiming it",
+      "one_page_is_not_enough": false,
+      "require_phrases": [],
+      "rank": 1
+    }
+  ],
+
+  "research": {
+    "depth": "one or two searches per prospect, looking for one specific true thing nobody else would mention",
+    "must_find": "one verifiable, slightly surprising specific. If you cannot find one, dig further or skip the lead.",
+    "verify_on_every_variant": true,
+    "quote_clip_length": null,
+    "never_claim": [
+      "A measurement you cannot trust: load times, traffic, rankings. A prospect can disprove a bad number in one click and the whole email dies with it.",
+      "A platform's list price as what this prospect pays.",
+      "An absence you did not check. A field you defaulted to empty is not a verified absence."
+    ]
+  },
+
+  "throughput": {
+    "_comment": "Set expectations before a run. A researched lead with a bespoke pitch is roughly 3 to 6 tool calls plus the writing.",
+    "researched_per_session": "8-15",
+    "from_profile_data_only": "30-40, and do not, unless asked",
+    "note": "Ten specific emails beat two hundred generic ones. Volume has never been the bottleneck; the close is."
+  }
+}

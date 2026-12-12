@@ -1,0 +1,137 @@
+{
+  "_profile": "TEST D. An SEO freelancer targeting US businesses. The market where it is easiest to sound like spam, so the copy rules are the strictest in this set and the never-claim list is the longest.",
+
+  "profile": {
+    "operator": { "name": "Marcus Deel", "role": "freelance SEO consultant", "pronouns": "he/him", "location": "Austin, Texas" },
+    "business": {
+      "name": "Deel Search",
+      "what_you_do": "I fix the technical and on-page reasons a site does not rank, then hand over a written record of every change so the client could do the next one themselves.",
+      "years_doing_it": 11,
+      "proof": [
+        "34 engagements since 2022, 21 of them fixed-scope audits rather than retainers",
+        "A regional supplier went from 1,100 to 4,300 monthly organic sessions over eight months; both figures from their own Search Console, which I will show on a call",
+        "I publish the changes I make, so the client can take the documentation to anyone"
+      ],
+      "what_makes_you_different": "Fixed scope and a written handover, not a monthly retainer with a dashboard. Most of this industry sells the dashboard."
+    },
+    "services": [
+      {
+        "name": "Technical audit and fix",
+        "what_it_is": "A crawl, a prioritised list of what is actually costing rankings, and then the fixes made, not just recommended.",
+        "deliverables": ["full crawl", "prioritised findings with the measured impact of each", "the fixes implemented", "schema and internal linking", "a written handover document"],
+        "price": "$3,200",
+        "price_note": "half up front, half on handover. Four to six weeks.",
+        "best_for": "A site with real content that is not ranking for terms it should own."
+      },
+      {
+        "name": "Audit only",
+        "what_it_is": "The same crawl and the same prioritised findings, written so their own developer can do the work.",
+        "deliverables": ["full crawl", "prioritised findings", "implementation notes for a developer"],
+        "price": "$1,100",
+        "price_note": "paid up front",
+        "best_for": "A business with a developer already, or one that wants to see the thinking before committing to the work."
+      }
+    ],
+    "outreach_goal": "Two audit-and-fix engagements a quarter, plus enough audit-only work to keep the gaps full.",
+    "offer": {
+      "free_value": "The single highest-impact technical finding on their site, with the exact fix, written so their own developer can do it this week. No report, no call required.",
+      "ask": "reply with the word crawl and I will send the three findings above it in priority order",
+      "close_ask": "Shall I send the scope and the deposit link?",
+      "terms": "Half up front, half on handover. Four to six weeks. No retainer unless they ask for one."
+    },
+    "positioning": {
+      "core_argument": "You are not outranked because your competitors write better. You are outranked because something on your site stops the page being understood, and it is usually one thing you could fix this week.",
+      "stakes": "A page that cannot be crawled or cannot be understood does not compete at all, however good it is. It is not losing the race; it is not in it.",
+      "never_say": [
+        "'I noticed some issues with your website': the single most spam-coded opening line in this industry",
+        "anything about page one, guaranteed rankings, or a number of keywords",
+        "anything implying their current agency is incompetent",
+        "any traffic, ranking, or domain authority figure from a third-party tool as if it were fact"
+      ]
+    },
+    "compliance": {
+      "commercial_email": true,
+      "opt_out_line": "If you would rather I did not write again, reply with the word stop and I will not.",
+      "postal_address": "Deel Search, 2028 E Ben White Blvd, Ste 240-3117, Austin, TX 78741",
+      "honour_opt_out_within_days": 1,
+      "log_where_each_address_was_published": true
+    },
+    "copy": {
+      "prices_in_cold_email": false,
+      "word_cap": 200,
+      "word_floor": 65,
+      "subject_cap": 60,
+      "register": "Technical, specific, unexcited. The whole differentiator is sounding like an engineer rather than a sales floor. Name the finding precisely enough that their developer could act on it from the email alone.",
+      "banned_phrases": ["I noticed some issues with your website", "first page of Google", "rank higher", "boost your traffic", "SEO audit", "free consultation", "quick call", "grow your business online", "domain authority", "keyword research", "we can help you", "increase visibility", "drive more traffic", "page one"],
+      "required_phrases": []
+    },
+    "follow_up": { "intervals_days": [4, 12], "max_follow_ups": 2, "rule": "A follow-up carries the next finding in priority order, with its fix. Never a reminder." }
+  },
+
+  "targeting": {
+    "audience": {
+      "who": ["B2B manufacturers and industrial suppliers", "regional ecommerce with 200 to 5,000 products", "multi-location service businesses", "SaaS companies with a content library and no in-house SEO", "specialist professional firms"],
+      "ideal": "A business with real content already published and a technical problem stopping it ranking: 300 pages, a crawlable-depth problem, and someone technical on staff who will recognise the finding as correct. They do not need convincing that search matters; they need the fault found.",
+      "decision_maker": "A marketing director or an owner. Not a content writer, who will agree and have no budget, and not a CTO, for whom this is not a priority.",
+      "not": ["anyone already paying an SEO agency, unless they say otherwise themselves", "single-page brochure sites: nothing to crawl and nothing to fix", "pure local businesses with no content, where the work is a Google Business Profile and not an audit", "anyone whose traffic problem is that nobody wants their product"]
+    },
+    "geographies": { "include": ["US"], "exclude": ["CA", "GB", "IE", "DE", "NL", "FR", "AU"], "_note": "US only, under CAN-SPAM, with a working opt-out and the postal address on every message. Opt-outs honoured within one business day rather than the statutory ten, because this industry has burned its own deliverability and the only defence is being strict." },
+    "platforms": [
+      { "name": "Industry trade directories", "how": "member and supplier lists by sector, which carry a site and often a named contact", "search_shape": "sector + supplier directory + state", "yields": "unmeasured", "notes": "Paid membership, so every entry is a business that spends on acquisition." },
+      { "name": "Trade show exhibitor lists", "how": "exhibitor directories, published before and after each show", "search_shape": "show name + exhibitor list + year", "yields": "unmeasured", "notes": "A booth costs thousands. The densest proof of marketing budget in B2B, and the lists are public." },
+      { "name": "Job postings", "how": "companies hiring a marketing or content role, which signals an active budget and no current specialist", "search_shape": "'content marketing manager' + industry + location", "yields": "unmeasured", "notes": "A company hiring for content has a budget and nobody doing this yet. Time-sensitive: the window closes when they hire." },
+      { "name": "Review and comparison sites", "how": "vendor listings in B2B software and supplier categories", "search_shape": "category + vendors", "yields": "unmeasured", "notes": "A paid listing is a pay signal in itself." }
+    ],
+    "qualification": {
+      "min_pay_signals": 2,
+      "pay_signals": [
+        { "name": "pays_for_ads", "proves": "an ad account with a card on file", "verify_by": "a Google Ads AW- conversion id on the page. A social pixel is free to install and does not count." },
+        { "name": "pays_email_host", "proves": "paid mailbox seats", "verify_by": "an MX record for a paid provider on their own domain" },
+        { "name": "pays_for_martech", "proves": "a paid marketing stack", "verify_by": "a marketing automation or CRM tracking script whose product has no free tier at this scale" },
+        { "name": "hiring", "proves": "an approved budget line right now", "verify_by": "a live posting for a marketing, content or ecommerce role on their own careers page" },
+        { "name": "trade_show_exhibitor", "proves": "five figures of marketing spend", "verify_by": "their name on a named show's own exhibitor list, with the year" },
+        { "name": "paid_directory_listing", "proves": "they pay for lead generation", "verify_by": "a sponsored or premium listing on a directory that charges for it" },
+        { "name": "ecommerce_at_scale", "proves": "a real commercial operation with platform fees", "verify_by": "a product count above 200 on a paid ecommerce platform" },
+        { "name": "pays_for_content", "proves": "they already buy the adjacent service", "verify_by": "bylined articles by named freelance writers, or an agency credit on content" }
+      ],
+      "never_counts": ["a social pixel", "a free analytics install", "a LinkedIn company page", "a blog with no bylines", "a free CRM tier"],
+      "activity": {
+        "conditions": [
+          { "name": "content published in the last 90 days", "threshold": "at least one page", "why": "a dead content library means nobody is responsible for this internally, so there is nobody to sell to" },
+          { "name": "indexable pages", "threshold": "50 or more", "why": "below this there is no technical SEO problem worth $3,200; the work is a profile listing" },
+          { "name": "site age", "threshold": "3 years or more", "why": "a newer site's ranking problem is usually age, which no audit fixes" }
+        ],
+        "missing_history_is": "drop"
+      },
+      "disqualifiers": [
+        "An SEO agency credit, an agency tracking parameter, or an obvious agency content pattern: somebody has this account.",
+        "Fewer than 50 indexable pages: there is no audit to sell, and pretending otherwise is the industry's standard dishonesty.",
+        "A site already technically clean. If the crawl finds nothing real, there is no email to send. This is the most common drop and it should be.",
+        "Institutional domains: .edu, .gov, .mil. They buy through procurement.",
+        "A franchise location on a corporate domain: the site is not theirs to change.",
+        "Anyone whose actual problem is demand rather than search. An audit will not fix a product nobody wants, and selling one anyway is how this industry got its reputation."
+      ]
+    },
+    "opportunities": [
+      { "angle": "noindex_live", "claim": "A live, valuable page carries a noindex directive or is disallowed in robots.txt, so it cannot rank at all.", "verified_by": "the robots meta tag or the robots.txt rule, quoted exactly, on a page that is clearly meant to be public", "rank": 1 },
+      { "angle": "canonical_wrong", "claim": "Their canonical tags point at a different URL than the one serving the content, so search engines consolidate the wrong page.", "verified_by": "the canonical tag read on three separate pages and compared with each page's own URL", "one_page_is_not_enough": true, "rank": 2 },
+      { "angle": "js_only_content", "claim": "The page body is empty without JavaScript, so anything that does not run scripts sees nothing of their content.", "verified_by": "the raw HTML fetched without a browser contains no body copy", "rank": 3 },
+      { "angle": "duplicate_titles", "claim": "A named number of pages share one title tag, so a whole section competes with itself.", "verified_by": "a crawl of at least 50 pages with the duplicate count recorded exactly", "one_page_is_not_enough": true, "rank": 4 },
+      { "angle": "no_schema_on_products", "claim": "Product or service pages carry no structured data, so the listing cannot show price or availability.", "verified_by": "no JSON-LD and no microdata of the relevant type on three product pages", "one_page_is_not_enough": true, "rank": 5 }
+    ],
+    "research": {
+      "depth": "fetch the homepage and three deep pages, read robots.txt, read the sitemap, check canonicals, check rendering without JavaScript",
+      "must_find": "one technical fault that is certainly real, named precisely enough that their own developer could fix it from the email",
+      "verify_on_every_variant": true,
+      "never_claim": [
+        "any traffic, ranking, keyword volume or domain authority number from a third-party tool. Those are estimates, the prospect may have the real figure in front of them, and being wrong about it ends the email.",
+        "a Core Web Vitals or load-time number from a single run. Run a control against a known-fast site; if the control is slow, the measurement is about the network, not the prospect.",
+        "that a page 'is not ranking', which I cannot see from outside. Only that it cannot be crawled, cannot be understood, or competes with itself.",
+        "anything about what a competitor is doing that I have not verified on the competitor's own site"
+      ]
+    },
+    "throughput": { "researched_per_session": "6-10", "note": "A real technical finding takes four or five fetches plus a no-JavaScript render. Slower than any other market here, and the slowness is the product." }
+  },
+
+  "rules": "# My outreach rules\n\n## Research\n\n- Never write without a technical finding I have verified myself, on the live site, with the exact tag or rule quoted.\n- Fetch without JavaScript as well as with it. Half the real findings in this market only show up in the raw HTML.\n- Run a control before quoting any performance measurement.\n\n## Who to write to\n\n- Two pay signals, or skip.\n- Under 50 indexable pages: skip. There is no audit to sell and saying otherwise is this industry's standard lie.\n- If the crawl finds nothing real, send nothing. This is the most common outcome and that is correct.\n- If somebody already has an SEO agency, skip unless they tell me themselves.\n\n## Writing\n\n- Never, under any circumstances, the phrase 'I noticed some issues with your website'.\n- Never a number from a third-party estimate tool. Only what I measured on their own site.\n- Never mention page one, rankings guaranteed, or keyword counts.\n- Name the finding precisely enough that their developer could fix it from the email without me.\n- Under 200 words. Subject under 60 characters, lowercase, no sales words.\n- No prices in a cold email.\n\n## Follow-ups\n\n- Two maximum, each carrying the next finding in priority order. Never a reminder.\n\n## Never\n\n- Never imply their current agency is incompetent.\n- Never sell an audit to someone whose problem is demand rather than search.\n"
+}

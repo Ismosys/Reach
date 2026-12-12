@@ -1,0 +1,131 @@
+{
+  "_profile": "TEST C. A graphic designer targeting self-publishing authors and small presses. Shows the system working where the prospect is an individual with a project, not a business with a budget line, and where the pay signal is a published book rather than a domain.",
+
+  "profile": {
+    "operator": { "name": "Priya Raman", "role": "book cover designer and typesetter", "pronouns": "she/her", "location": "Toronto, Canada" },
+    "business": {
+      "name": "Raman Editions",
+      "what_you_do": "I design book covers and set interiors for self-publishing authors and small presses, print and ebook, ready for upload.",
+      "years_doing_it": 7,
+      "proof": [
+        "Over 200 covers, 40-odd of them for returning authors",
+        "Three covers on the Globe and Mail bestseller list",
+        "Every interior supplied as a print-ready PDF that has passed the printer's preflight first time"
+      ],
+      "what_makes_you_different": "I set the interior as well as the cover, from the same brief, so the spine width is right the first time and the ebook does not have to be rebuilt. Most cover designers hand you an image and leave the hard part."
+    },
+    "services": [
+      {
+        "name": "Cover and interior",
+        "what_it_is": "Front, spine and back cover at the correct spine width for the final page count, plus the typeset interior for print and a reflowable ebook.",
+        "deliverables": ["three cover concepts, one taken to finish", "print-ready wrap PDF", "typeset interior PDF", "reflowable EPUB", "two rounds of revisions"],
+        "price": "CA$1,450",
+        "price_note": "half up front, half on delivery. A second edition at the same trim is CA$250.",
+        "best_for": "An author with a finished, edited manuscript and a publication date."
+      },
+      {
+        "name": "Cover only",
+        "what_it_is": "The cover wrap and an ebook cover, at the right spine width, with the interior left to them.",
+        "deliverables": ["three concepts, one finished", "print-ready wrap PDF", "ebook cover JPEG"],
+        "price": "CA$650",
+        "price_note": "paid on delivery",
+        "best_for": "An author who already has a typesetter, or a series where the interior template exists."
+      }
+    ],
+    "outreach_goal": "Three cover-and-interior projects a month, with a quarter of them from authors who come back for a second book.",
+    "offer": {
+      "free_value": "A read of how their current cover performs at thumbnail size, which is the only size that matters in a store listing, naming the two elements that disappear at 80 pixels wide.",
+      "ask": "reply with the word thumbnail and I will send the read for your current cover",
+      "close_ask": "Shall I put you in for the first week of next month?",
+      "terms": "Half up front, half on delivery. Four weeks from the brief, and I need the final page count before the spine can be set."
+    },
+    "positioning": {
+      "core_argument": "A reader decides about your book at 80 pixels wide, in a list of forty others, before they have read a word of it. Everything on a cover that does not survive that size is decoration.",
+      "stakes": "A cover whose title is unreadable at thumbnail size costs sales on every single listing impression, for the whole life of the book, and it is the cheapest thing on the entire project to fix.",
+      "never_say": [
+        "anything that implies their book is bad, or that their cover is ugly: they may have made it themselves and they are emotionally invested",
+        "any sales projection",
+        "'let me make it look professional': it insults the version they have"
+      ]
+    },
+    "compliance": {
+      "commercial_email": true,
+      "opt_out_line": "If you would prefer I did not write again, reply with the word stop and I will not.",
+      "postal_address": "Raman Editions, 401 Richmond St W, Unit 118, Toronto, ON M5V 3A8",
+      "honour_opt_out_within_days": 2,
+      "log_where_each_address_was_published": true
+    },
+    "copy": {
+      "prices_in_cold_email": false,
+      "word_cap": 210,
+      "word_floor": 55,
+      "register": "Warm, careful, specific. These are people who wrote a book. Respect the thing they made, and be concrete about the one craft problem.",
+      "banned_phrases": ["eye-catching", "stand out from the crowd", "professional look", "bestseller", "your masterpiece", "unleash", "aspiring author", "indie author hustle"],
+      "required_phrases": []
+    },
+    "follow_up": { "intervals_days": [6, 14], "max_follow_ups": 2, "rule": "A follow-up offers the thumbnail read written out in full, or notes that their next book in the series is announced." }
+  },
+
+  "targeting": {
+    "audience": {
+      "who": ["self-publishing authors with at least one book out", "small independent presses publishing two to fifteen titles a year", "hybrid-published authors who pay for their own production", "authors with a series in progress"],
+      "ideal": "An author with two to six published books, a series in progress, who paid an editor for the last one and sells through a store listing. A series means the next cover is already needed, and an editor's credit proves they pay for production.",
+      "decision_maker": "The author themselves for self-published; the publisher or production manager for a small press. Never the publicist.",
+      "not": ["anyone whose only book is free or permanently discounted", "writers with no published title at all", "vanity press clients, who have already been charged for a cover", "anyone whose listing shows a publisher's in-house design team"]
+    },
+    "geographies": { "include": ["US", "CA"], "exclude": ["GB", "IE", "DE", "NL", "AU", "NZ"], "_note": "Operator is in Canada, so CASL applies to them directly: cold mail is sent only where there is a business relationship or an address the prospect published for the purpose of being contacted about work, and the mailing address above is on every message. US prospects are covered under CAN-SPAM with the same footer. Consent jurisdictions in Europe are excluded entirely." },
+    "platforms": [
+      { "name": "Store listings by category", "how": "browse a bookstore's category and new-release pages, then follow each author's own site from the listing", "search_shape": "<genre> + <recent month>", "yields": "unmeasured", "notes": "The listing shows the cover, the publisher and the page count. The author's own site has the address." },
+      { "name": "Author websites", "how": "an author with a site almost always publishes a contact address or a form", "search_shape": "author name + official site", "yields": "unmeasured", "notes": "A site on their own domain is the first pay signal." },
+      { "name": "Writers' association member directories", "how": "genre associations publish member lists with sites", "search_shape": "association + member directory", "yields": "unmeasured", "notes": "Membership is paid and usually requires a qualifying sale, so it filters for working authors." },
+      { "name": "Small press catalogues", "how": "press sites list forthcoming titles and a submissions or production contact", "search_shape": "independent press + forthcoming", "yields": "unmeasured", "notes": "A press buys covers repeatedly, which is worth far more than one author." },
+      { "name": "Crowdfunding campaigns", "how": "funded book campaigns, which publish a creator contact", "search_shape": "publishing category, successfully funded", "yields": "unmeasured", "notes": "A funded campaign is money already raised and earmarked for production. The strongest single signal in this market." }
+    ],
+    "qualification": {
+      "min_pay_signals": 2,
+      "pay_signals": [
+        { "name": "published_paid_book", "proves": "they paid for production of a real title", "verify_by": "a listing with a price above zero and an ISBN" },
+        { "name": "paid_an_editor", "proves": "they already buy professional services for their books", "verify_by": "a named editor in the front matter, the acknowledgements, or on their site" },
+        { "name": "owns_domain", "proves": "a recurring registrar bill", "verify_by": "an author site on their own domain that resolves" },
+        { "name": "print_edition_exists", "proves": "they paid for print setup, not just a free ebook upload", "verify_by": "a paperback or hardcover edition in the listing, with a page count" },
+        { "name": "funded_campaign", "proves": "money raised and earmarked", "verify_by": "a successfully funded publishing campaign under their name" },
+        { "name": "paid_association_member", "proves": "a paid membership, usually with a sales threshold", "verify_by": "their entry in the association's own member directory" },
+        { "name": "pays_a_publicist", "proves": "they spend on launches", "verify_by": "a publicist credit or a press contact on a company domain" },
+        { "name": "audiobook_edition", "proves": "they paid a narrator or a production house", "verify_by": "an audiobook edition listed under the same title" }
+      ],
+      "never_counts": ["a free or permafree ebook", "a Wattpad or Medium profile", "a Goodreads author page", "social media followers", "a newsletter signup"],
+      "activity": {
+        "conditions": [
+          { "name": "a title published in the last 18 months", "threshold": "at least one", "why": "an author who stopped publishing is not buying a cover" },
+          { "name": "titles published lifetime", "threshold": "2 or more", "why": "a first-time author usually has not decided to pay for anything yet" },
+          { "name": "a next book announced or a series incomplete", "threshold": "true", "why": "the whole pitch depends on there being a next cover to design" }
+        ],
+        "missing_history_is": "drop"
+      },
+      "disqualifiers": [
+        "A publisher's in-house design credit on the listing: the decision is not theirs.",
+        "A vanity press imprint: they have already been charged for a cover and will not pay twice.",
+        "Only free titles: no money has ever moved.",
+        "An agent's or publicist's address: the wrong person, and never use the author's first name on it.",
+        "A cover that is genuinely good. Writing to them with a craft criticism is a lie, and they will know it.",
+        "Institutional domains, and academic presses, which buy through procurement."
+      ]
+    },
+    "opportunities": [
+      { "angle": "thumbnail_failure", "claim": "A named element of the cover is unreadable at store-listing thumbnail size: the title set too light, a subtitle at 6% of the frame, a texture that turns to noise.", "verified_by": "the cover image downloaded and inspected at 80px wide, with the failing element named", "rank": 1 },
+      { "angle": "spine_wrong", "claim": "The print spine width does not match the page count, so the wrap is misaligned on the physical book.", "verified_by": "page count from the listing against the visible spine text position on the cover image", "rank": 2 },
+      { "angle": "series_inconsistent", "claim": "The books in the series do not read as a series at thumbnail size: different type, different treatment, so a reader does not recognise book three as the same shelf.", "verified_by": "all covers in the series compared side by side at thumbnail size", "rank": 3 },
+      { "angle": "next_book_announced", "claim": "They have announced a next title with no cover revealed yet, which is exactly when a cover is commissioned.", "verified_by": "their own announcement, with the date", "rank": 4 },
+      { "angle": "interior_rebuilt", "claim": "The ebook interior was built from the print file, so the reflowable edition has fixed line breaks and broken headings.", "verified_by": "the store's own sample pages", "rank": 5 }
+    ],
+    "research": {
+      "depth": "download the cover, view it at 80 pixels wide, read the listing for page count and edition, read the front matter sample for an editor credit",
+      "must_find": "one craft observation about this specific book that is true, checkable, and useful to them even if they never reply",
+      "verify_on_every_variant": true,
+      "never_claim": ["any sales figure or projection", "that their cover is amateur, ugly or self-made", "that a specific genre convention is mandatory"]
+    },
+    "throughput": { "researched_per_session": "8-12", "note": "Each lead needs the cover downloaded and looked at properly. There is no shortcut and the shortcut is what makes the email worthless." }
+  },
+
+  "rules": "# My outreach rules\n\n## Research\n\n- Download the cover and look at it at 80 pixels wide before writing a word. That is the only size a buyer sees it at.\n- Read the sample's front matter for an editor credit. An author who paid an editor will pay a designer.\n\n## Who to write to\n\n- Two pay signals. A free ebook and a follower count are not signals.\n- There must be a next book, announced or implied by an unfinished series. No next book, no commission.\n- If the cover is genuinely good, skip them. I am not going to invent a problem.\n\n## Writing\n\n- Never say or imply their cover is bad, amateur or homemade. They may have made it. One concrete craft observation, warmly, and nothing else.\n- No prices in a cold email.\n- Respect the book. They wrote a book.\n- Under 210 words.\n\n## Follow-ups\n\n- Two maximum. The first one sends the full thumbnail read.\n\n## Never\n\n- Never use an author's first name on an agent's or publicist's address.\n- Never promise anything about sales.\n"
+}

@@ -1,0 +1,91 @@
+{
+  "_comment": "WHO YOU ARE. Every value here is an example: replace all of them. Claude fills this in by interviewing you (references/onboarding.md), or you edit it by hand. Nothing in this file is shared with anyone; it lives under ~/.outreach-engine and is never committed.",
+
+  "operator": {
+    "name": "CHANGEME: the real name that signs your email",
+    "role": "CHANGEME: what you call yourself, e.g. independent web designer",
+    "pronouns": "",
+    "location": "CHANGEME: city, region, country. Used for timezone sense and local-search angles.",
+    "reply_to": ""
+  },
+
+  "business": {
+    "name": "CHANGEME: trading name, or your own name if you have none",
+    "what_you_do": "CHANGEME: one plain sentence a stranger would understand. Not a tagline. 'I build five-page websites for working musicians' beats 'digital experiences that elevate your brand'.",
+    "website": "",
+    "years_doing_it": null,
+    "proof": [
+      "CHANGEME: things you can point at. A named client, a number you can stand behind, a before/after. Each one must be true and checkable, because a pitch may cite it."
+    ],
+    "what_makes_you_different": "CHANGEME: the thing a competitor could not honestly say."
+  },
+
+  "services": [
+    {
+      "name": "CHANGEME: the main thing you sell",
+      "what_it_is": "CHANGEME: what the buyer actually receives",
+      "deliverables": ["CHANGEME: the parts, named"],
+      "price": "CHANGEME: your price, for answering a reply. See copy.prices_in_cold_email.",
+      "price_note": "terms: deposit, stages, what is excluded",
+      "best_for": "CHANGEME: which kind of prospect this suits"
+    },
+    {
+      "name": "CHANGEME: the smaller, easier yes",
+      "what_it_is": "A cheaper or narrower version of the main service. Most installs should have one: it is the option a hesitant prospect can actually take, and they can only take it if they know it exists.",
+      "deliverables": [],
+      "price": "",
+      "price_note": "",
+      "best_for": ""
+    }
+  ],
+
+  "outreach_goal": "CHANGEME: what a win is. 'Two paid builds a month' is a goal. 'More exposure' is not. The close in every pitch is derived from this.",
+
+  "offer": {
+    "free_value": "CHANGEME: what you give away in the first email to earn a reply. The strongest version is a specific fix they can use whether or not they ever hire you. 'Do these two things today regardless of whether we ever speak again' is the line that makes people answer.",
+    "ask": "CHANGEME: the one-word-answerable question the cold email closes on, e.g. 'reply with the word blueprint and I will send the page plan'",
+    "close_ask": "CHANGEME: the question that closes a warm thread, e.g. 'Shall I send the deposit link?'",
+    "terms": "CHANGEME: deposit and schedule, for when they say yes"
+  },
+
+  "positioning": {
+    "core_argument": "CHANGEME: the one sentence that reframes the prospect's situation. The strongest kind changes the question from 'do I want this' to 'which version do I want'.",
+    "stakes": "CHANGEME: what it costs them to leave things as they are, stated without hype",
+    "never_say": [
+      "CHANGEME: arguments that misfire on your audience. Be specific: knowing what not to say is worth more than another benefit."
+    ]
+  },
+
+  "compliance": {
+    "_comment": "NOT style preferences. US CAN-SPAM requires a working opt-out and a deliverable postal address on commercial email, with no bulk threshold, and it applies based on where the recipient is. Canada's CASL requires an address too. The guard refuses to draft a cold commercial email without both.",
+    "commercial_email": true,
+    "opt_out_line": "CHANGEME, e.g.: If you would rather I did not write again, reply with the word stop and I will not.",
+    "postal_address": "CHANGEME: an address where post can actually be delivered. A city and ZIP with no street or box number does not satisfy the law. A private mailbox service is the usual answer, because this becomes visible to every recipient.",
+    "honour_opt_out_within_days": 10,
+    "log_where_each_address_was_published": true
+  },
+
+  "copy": {
+    "_comment": "The guard's knobs. Defaults are the hard-won settings; change them deliberately.",
+    "prices_in_cold_email": false,
+    "word_cap": 240,
+    "word_floor": 45,
+    "subject_cap": 78,
+    "require_closing_question": true,
+    "require_signoff": true,
+    "require_greeting": true,
+    "require_verified_specific": true,
+    "banned_phrases": [],
+    "allow_phrases": [],
+    "required_phrases": [],
+    "subject_style": "short, lowercase, specific, no sales words. The best ones quote something only that person would recognise.",
+    "register": "CHANGEME: how you write. e.g. plain, warm, specific. Like a competent person who actually looked, not a salesperson.",
+    "variants_per_slot": 3
+  },
+
+  "follow_up": {
+    "intervals_days": [4, 11, 25],
+    "max_follow_ups": 2,
+    "rule": "A follow-up must carry something new: another verified finding, or a genuinely useful piece of free value. 'Just bumping this' is a reason to be filtered."
+  }
+}

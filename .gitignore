@@ -1,0 +1,28 @@
+# Never commit anything that belongs to a person rather than the project.
+# The configuration directory lives outside the repo on purpose, but guard against a
+# copy being made inside it.
+accounts.json
+.private-strings
+senders.json
+*.local.json
+profile.json
+targeting.json
+rules.md
+!skill/config-templates/rules.example.md
+state.json
+records/
+campaigns/
+.outreach-engine/
+
+# Working files
+*.leads.json
+messages.json
+passed.json
+leads*.json
+answers.json
+*.log
+
+node_modules/
+.DS_Store
+.env
+.env.*

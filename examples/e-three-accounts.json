@@ -1,0 +1,164 @@
+{
+  "_profile": "TEST E. A virtual assistant agency running three mailboxes on three different providers, with different rules and caps per inbox, and two campaigns. Shows the multi-account and multi-campaign setup rather than a new market.",
+
+  "_setup": [
+    "The profile and targeting below are the base configuration. Two campaigns override parts of it.",
+    "",
+    "# 1. the base configuration",
+    "node skill/scripts/onboard.mjs init --from examples/e-three-accounts.json",
+    "",
+    "# 2. three mailboxes on three providers, each with its own name, cap and rules",
+    "node skill/scripts/accounts.mjs add --email hello@brightdesk.example --name 'Erin Hale' \\",
+    "  --label gmail-main --host imap.gmail.com --port 993 --daily-cap 25 --stdin-password \\",
+    "  --rules 'The main inbox. Warm, first-person, signs Erin. Takes every reply.'",
+    "",
+    "node skill/scripts/accounts.mjs add --email erin@brightdesk.example --name 'Erin Hale' \\",
+    "  --label workspace --host imap.gmail.com --port 993 --daily-cap 20 --stdin-password \\",
+    "  --rules 'Google Workspace seat on the company domain. Used for larger prospects only: a company-domain sender outperforms a free one above about 20 staff.'",
+    "",
+    "node skill/scripts/accounts.mjs add --email studio@brightdesk.example --name 'Dan Oyelaran' \\",
+    "  --label fastmail --host imap.fastmail.com --port 993 --daily-cap 15 --stdin-password \\",
+    "  --rules 'Fastmail, second persona, signs Dan. Plainer and shorter register. Creative-sector prospects only.'",
+    "",
+    "# 3. test all three: each should report its own Drafts folder and room today",
+    "node skill/scripts/accounts.mjs test",
+    "",
+    "# 4. two campaigns, with one inbox pinned to the creative one",
+    "node skill/scripts/onboard.mjs campaign new agencies",
+    "node skill/scripts/onboard.mjs campaign new ecommerce",
+    "node skill/scripts/accounts.mjs set --email studio@brightdesk.example --campaigns agencies",
+    "",
+    "# 5. check what the engine thinks is true",
+    "node skill/scripts/onboard.mjs show",
+    "node skill/scripts/doctor.mjs",
+    "",
+    "Caps total 60 drafts a day across the three. draft.mjs keeps one shared queue, so each",
+    "inbox pulls until its own cap is used: a failing login does not strand its share, and a",
+    "prospect already in one inbox's Sent or Drafts is offered to another.",
+    "",
+    "Note that all three mailboxes are on the company domain, two of them at one provider.",
+    "Read compliance.md: mailboxes at one provider used for one campaign share a sending",
+    "reputation and are not independent senders. Three is fine. Fifteen is one sender with",
+    "fifteen addresses, and the provider's terms usually say so."
+  ],
+
+  "profile": {
+    "operator": { "name": "Erin Hale", "role": "founder, virtual assistant agency", "pronouns": "she/her", "location": "Brighton, England" },
+    "business": {
+      "name": "Brightdesk",
+      "what_you_do": "I place trained virtual assistants with small agencies and ecommerce teams, part-time, on a rolling monthly basis.",
+      "years_doing_it": 4,
+      "proof": [
+        "22 placements live, average tenure 14 months",
+        "Three clients have taken a second VA within six months of the first",
+        "Every VA is trained on the client's own tools before week one, and the client interviews two candidates"
+      ],
+      "what_makes_you_different": "The client interviews two candidates and keeps the same person. Most of this industry rotates whoever is free that week, which is why the work never gets better."
+    },
+    "services": [
+      {
+        "name": "Dedicated VA, 20 hours a week",
+        "what_it_is": "One trained assistant, the same person every week, on the client's own tools, with a named account manager.",
+        "deliverables": ["two candidates to interview", "onboarding on their tools", "20 hours a week", "monthly review", "cover arranged for holiday"],
+        "price": "£1,350 a month",
+        "price_note": "rolling monthly, 30 days' notice, no setup fee",
+        "best_for": "An agency or ecommerce team of 5 to 30 where the founder is still doing admin."
+      },
+      {
+        "name": "Dedicated VA, 10 hours a week",
+        "what_it_is": "The same arrangement at half the hours, usually one morning a day.",
+        "deliverables": ["two candidates to interview", "onboarding", "10 hours a week", "monthly review"],
+        "price": "£720 a month",
+        "price_note": "rolling monthly, 30 days' notice",
+        "best_for": "A smaller team, or a first trial before going to 20 hours."
+      }
+    ],
+    "outreach_goal": "Three new placements a month, with at least one being a second VA for an existing client.",
+    "offer": {
+      "free_value": "A written list of the admin tasks visible from the outside of their business that are almost certainly being done by somebody too senior to be doing them, drawn from their own job ads and their own site.",
+      "ask": "reply with the word list and I will send the task list I put together for your team",
+      "close_ask": "Shall I set up two candidate interviews for next week?",
+      "terms": "Rolling monthly, 30 days' notice either way, no setup fee."
+    },
+    "positioning": {
+      "core_argument": "The most expensive person in a small company is usually the one doing the inbox, and it is the only cost nobody measures.",
+      "stakes": "Every hour a founder spends on scheduling and invoicing is an hour not spent on the work only they can do, and at a founder's effective rate it is the most expensive admin in the building.",
+      "never_say": ["anything about offshore, cheap labour, or cost per hour comparisons", "'scale your business'", "anything implying their team is inefficient"]
+    },
+    "compliance": {
+      "commercial_email": true,
+      "opt_out_line": "If you would rather I did not write again, reply with the word stop and I will not.",
+      "postal_address": "Brightdesk, 24 Queens Road, Office 6, Brighton, BN1 3XB",
+      "honour_opt_out_within_days": 2,
+      "log_where_each_address_was_published": true
+    },
+    "copy": {
+      "prices_in_cold_email": false,
+      "word_cap": 190,
+      "word_floor": 50,
+      "register": "Direct, warm, unflashy. Founder to founder.",
+      "banned_phrases": ["scale your business", "offshore", "cost-effective", "rockstar", "ninja", "10x", "free up your time", "work smarter"],
+      "required_phrases": []
+    },
+    "follow_up": { "intervals_days": [5, 13], "max_follow_ups": 2, "rule": "A follow-up sends the task list in full, or notes a new job ad they have posted." }
+  },
+
+  "targeting": {
+    "audience": {
+      "who": ["marketing and design agencies with 5 to 30 staff", "ecommerce teams with 5 to 40 staff", "consultancies and professional firms where partners do their own admin"],
+      "ideal": "An agency or ecommerce team of 8 to 25 that has recently advertised for a junior coordinator or an office all-rounder, which means the need is real, budgeted and currently unmet.",
+      "decision_maker": "The founder or the operations lead. Never an existing office manager, who may reasonably read this as a threat to their job.",
+      "not": ["companies under 5 staff: the founder does everything and cannot delegate yet", "over 50 staff: they hire directly and have HR", "anyone with a VA or outsourcing credit already visible", "recruitment agencies, who are competitors"]
+    },
+    "geographies": { "include": ["GB", "IE"], "exclude": ["DE", "NL", "FR", "US"], "_note": "UK operator writing to UK companies. Cold mail restricted to incorporated businesses at corporate mailboxes, because PECR reg 2 treats an unincorporated sole trader as an individual subscriber and consent would be required. Incorporation is checked on the prospect's own site, where a company must publish its registered number." },
+    "platforms": [
+      { "name": "Job boards", "how": "live postings for coordinator, office manager and administrator roles at companies in the size band", "search_shape": "role title + city + company size", "yields": "unmeasured", "notes": "The single best signal in this market: a live ad is a budgeted, unmet need. Time-sensitive, so work it weekly." },
+      { "name": "Agency directories", "how": "directories list agencies with staff counts, specialisms and a contact", "search_shape": "specialism + region", "yields": "unmeasured", "notes": "A paid listing is a pay signal, and the staff count filters the size band directly." },
+      { "name": "Awards shortlists", "how": "industry award entries name the agency and usually its size", "search_shape": "award + year + shortlist", "yields": "unmeasured", "notes": "Entering costs money and winning means growth, which means admin load." },
+      { "name": "Ecommerce platform showcases", "how": "platform case-study and showcase pages name the merchant and often the team", "search_shape": "platform + showcase + category", "yields": "unmeasured", "notes": "A showcased merchant is on a paid plan at a reasonable scale." }
+    ],
+    "qualification": {
+      "min_pay_signals": 2,
+      "pay_signals": [
+        { "name": "hiring", "proves": "an approved budget line, right now", "verify_by": "a live job posting on their own careers page or a named board, with the date" },
+        { "name": "pays_email_host", "proves": "paid mailbox seats", "verify_by": "an MX record for a paid provider on their own domain" },
+        { "name": "incorporated", "proves": "a registered company with filing costs, and the basis for writing to them at all", "verify_by": "a company registration number published on their own site, as the disclosure regulations require" },
+        { "name": "paid_directory_listing", "proves": "they pay for lead generation", "verify_by": "a premium or sponsored entry in a directory that charges" },
+        { "name": "pays_for_saas", "proves": "a paid operational stack", "verify_by": "a project management or helpdesk product with no viable free tier at their headcount" },
+        { "name": "named_clients", "proves": "real revenue", "verify_by": "named client work on their own site, confirmed on the client's side where possible" },
+        { "name": "office_premises", "proves": "a lease", "verify_by": "a street address on their own contact page, not a virtual office provider's address" }
+      ],
+      "never_counts": ["a LinkedIn page", "a free project management tier", "follower counts", "a listing in a free directory"],
+      "activity": {
+        "conditions": [
+          { "name": "something published or posted in the last 60 days", "threshold": "at least one", "why": "a dormant agency is not hiring anybody" },
+          { "name": "headcount", "threshold": "between 5 and 40", "why": "below five the founder cannot delegate; above forty they hire directly" },
+          { "name": "trading history", "threshold": "2 years or more", "why": "a first-year company has no admin load to speak of" }
+        ],
+        "missing_history_is": "drop"
+      },
+      "disqualifiers": [
+        "An existing VA, outsourcing or offshore-team credit.",
+        "A recruitment or staffing company: a competitor.",
+        "An unincorporated sole trader, with no registered number published: consent would be required, so they are out of scope.",
+        "An office manager's mailbox as the only contact: writing there pitches somebody's job to them.",
+        "Institutional domains and public sector.",
+        "Under five or over fifty staff."
+      ]
+    },
+    "opportunities": [
+      { "angle": "hiring_coordinator", "claim": "They are advertising for a coordinator or all-rounder, which is the same need at four times the cost and a three-month lead time.", "verified_by": "the live posting, quoted with its date and title", "rank": 1 },
+      { "angle": "founder_doing_admin", "claim": "The founder's own address is the one on the contact page, the invoices page or the booking link, so they are personally handling admin.", "verified_by": "the address or booking link read off their own site, and matched to a named founder", "rank": 2 },
+      { "angle": "grew_recently", "claim": "They have announced growth, a new office or a round of hires, which is when admin load outruns the team.", "verified_by": "their own announcement, with the date", "rank": 3 }
+    ],
+    "research": {
+      "depth": "read the contact and about pages, check for a live job ad, check the registered number",
+      "must_find": "one thing showing admin is currently landing on somebody too senior for it",
+      "verify_on_every_variant": true,
+      "never_claim": ["a headcount from a third-party database", "a revenue figure", "that a named person is overworked"]
+    },
+    "throughput": { "researched_per_session": "10-14" }
+  },
+
+  "rules": "# My outreach rules\n\n## Research\n\n- Check for a live job ad first. It is the strongest signal in this market and it is time-limited.\n- Find the registered number on their own site before writing. No number, no email: they are out of scope.\n\n## Who to write to\n\n- Two pay signals, or skip.\n- 5 to 40 staff. Outside that band, skip.\n- Never the office manager's mailbox. I would be pitching somebody's job to them.\n- Any existing VA or outsourcing credit: skip.\n\n## Writing\n\n- Never the words offshore, cheap, or cost per hour. The pitch is continuity and seniority, not price.\n- No prices in a cold email.\n- Founder to founder. Under 190 words.\n\n## Which inbox\n\n- hello@ is the default and takes every reply.\n- erin@ on the company domain for prospects above about 20 staff: a company-domain sender does measurably better there.\n- studio@ signs as Dan, plainer and shorter, and only writes to creative-sector prospects. Pinned to the agencies campaign.\n- Always reply from the inbox that holds the thread, signed with that inbox's name.\n\n## Follow-ups\n\n- Two maximum. The first sends the task list in full.\n\n## Never\n\n- Never imply their team is inefficient. It is their team.\n"
+}
